@@ -1,0 +1,161 @@
+@import url("https://fonts.googleapis.com/css2?family=Open+Sans:ital&display=swap");
+
+:root.theme-dark {
+  --nx-bg: #111318;
+  --nx-bg-2: #181B22;
+  --nx-bg-3: #20242D;
+  --nx-surface: #272C36;
+  --nx-accent: #8B83E8;
+  --nx-accent-2: #7296E8;
+  --nx-text: #ECEEF4;
+  --nx-text-2: #A0A5B3;
+  --nx-muted: #737988;
+  --nx-line: rgba(255, 255, 255, 0.06);
+  --nx-hover: rgba(255, 255, 255, 0.04);
+
+  --background-primary: var(--nx-bg);
+  --background-secondary: var(--nx-bg-2);
+  --background-secondary-alt: var(--nx-bg-2);
+  --background-secondary-lighter: var(--nx-bg-3);
+  --background-tertiary: var(--nx-bg-3);
+  --background-textarea: var(--nx-bg-3);
+  --background-channel-header: var(--nx-bg);
+  --form-surface-background: var(--nx-bg-3);
+  --background-modifier-hover: var(--nx-hover);
+  --background-modifier-selected: var(--nx-surface);
+  --background-modifier-accent: var(--nx-line);
+  --background-modifier-accent-focus: var(--nx-accent);
+  --surface-interactive-hover-bg: var(--nx-hover);
+  --surface-interactive-selected-bg: var(--nx-surface);
+  --surface-interactive-selected-color: var(--nx-text);
+  --border-color: var(--nx-line);
+  --border-color-hover: rgba(255, 255, 255, 0.12);
+  --border-color-focus: var(--nx-accent);
+
+  --text-primary: var(--nx-text);
+  --text-chat: var(--nx-text);
+  --text-secondary: var(--nx-text-2);
+  --text-primary-muted: var(--nx-text-2);
+  --text-chat-muted: var(--nx-text-2);
+  --text-tertiary: var(--nx-text-2);
+  --text-tertiary-secondary: var(--nx-muted);
+  --text-tertiary-muted: var(--nx-muted);
+  --text-link: var(--nx-accent-2);
+  --message-timestamp-color: var(--nx-muted);
+  --interactive-muted: var(--nx-muted);
+  --interactive-active: var(--nx-text);
+
+  --brand-primary: var(--nx-accent);
+  --brand-secondary: var(--nx-accent-2);
+  --brand-primary-light: #A59EF0;
+  --brand-primary-fill: #FFFFFF;
+  --text-on-brand-primary: #FFFFFF;
+  --accent-primary: var(--nx-accent);
+
+  --button-primary-fill: #6F66D6;
+  --button-primary-active-fill: #625AC2;
+  --button-primary-text: #FFFFFF;
+  --button-secondary-fill: var(--nx-surface);
+  --button-secondary-active-fill: #313743;
+  --button-secondary-text: var(--nx-text);
+  --button-secondary-active-text: var(--nx-text);
+  --button-ghost-text: var(--nx-text);
+  --button-outline-border: rgba(255, 255, 255, 0.12);
+  --button-outline-text: var(--nx-text);
+  --control-button-normal-bg: transparent;
+  --control-button-normal-text: var(--nx-text-2);
+  --control-button-hover-bg: var(--nx-surface);
+  --control-button-hover-text: var(--nx-text);
+
+  --message-mention-color: var(--nx-accent);
+  --message-mention-bg: rgba(139, 131, 232, 0.09);
+  --message-mention-bg-hover: rgba(139, 131, 232, 0.13);
+  --message-reply-color: var(--nx-accent-2);
+  --message-reply-bg: rgba(114, 150, 232, 0.08);
+  --markup-mention-text: #B5B0F4;
+  --markup-mention-border: transparent;
+
+  --message-preview-card-background: var(--nx-bg-2);
+  --message-preview-card-border: var(--nx-line);
+
+  --radius-sm: 4px;
+  --radius-md: 6px;
+  --radius-lg: 8px;
+  --radius-xl: 10px;
+  --radius-2xl: 12px;
+  --media-border-radius: 8px;
+
+  --font-sans: "Open Sans", "Fluxer Sans", system-ui, var(--font-fallback-sans), sans-serif;
+  --font-sans-primary: var(--font-sans);
+
+  --scrollbar-thumb-bg: var(--nx-surface);
+  --scrollbar-thumb-bg-hover: #363C49;
+  --scrollbar-track-bg: transparent;
+}
+
+.theme-dark [aria-current="page"] [data-flx="app.channel-item.channel-item-core.channel-item-core"] {
+  background: var(--nx-surface);
+  box-shadow: inset 2px 0 0 var(--nx-accent);
+}
+
+.theme-dark [data-flx="app.channel-item-content.category-name"] {
+  font-weight: 600;
+}
+
+.theme-dark [data-flx^="channel.user-message.message-username"] {
+  font-weight: 600;
+}
+
+.theme-dark [data-flx="channel.embeds.embed.rich-embed.embed"] {
+  box-shadow: none;
+}
+
+.theme-dark [data-flx="channel.member-list-group-header"] {
+  color: var(--nx-muted);
+  font-weight: 600;
+}
+
+.theme-dark [data-flx="app.settings-modal-layout.settings-modal-sidebar-item.button"][data-selected="true"] {
+  background: var(--nx-surface);
+  color: var(--nx-text);
+}
+
+.theme-dark [data-flx="app.modal.header.h3"] {
+  font-size: 1.125rem;
+  font-weight: 600;
+}
+
+.theme-dark [data-flx="app.modal.modal-backdrop"] {
+  backdrop-filter: none;
+  -webkit-backdrop-filter: none;
+}
+
+.theme-dark ::selection {
+  background: rgba(139, 131, 232, 0.35);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .theme-dark [data-flx] {
+    transition-duration: 0.01ms !important;
+  }
+}
+
+.theme-dark [data-flx="app.sidebar-nav.fluxer-button.fluxer-button-icon"],
+.theme-dark [data-flx="app.sidebar-nav.favorites-button.fluxer-button-icon"],
+.theme-dark [data-flx="app.sidebar-nav.guild-list-item-presentation.guild-icon"]:has([data-flx="app.sidebar-nav.guild-list-item-presentation.guild-icon-acronym"]) {
+  --brand-primary: var(--nx-surface);
+  --brand-primary-fill: var(--nx-accent);
+}
+
+.theme-dark [data-flx="channel.direct-message.dm-list.clickable-item.clickable-item.button"] {
+  --brand-primary: var(--nx-surface);
+  --brand-primary-fill: var(--nx-accent);
+}
+
+.theme-dark [data-flx="guild.guild-tabs.guild-roles-tab.role-item.overwrite-item.click.button"],
+.theme-dark [data-flx="channel.channel-tabs.channel-permissions-tab.overwrite-item.overwrite-item.click.button"],
+.theme-dark [data-flx="ui.form.combobox.item"],
+.theme-dark [data-flx="channel.embeds.attachments.textual-attachment-language-combobox.item"] {
+  --brand-primary: var(--nx-surface);
+  --brand-primary-fill: var(--nx-text);
+}
