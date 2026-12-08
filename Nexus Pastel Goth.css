@@ -1,0 +1,189 @@
+@import url("https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:ital,wght@0,400;0,500;0,600;0,700;1,400;1,600&display=swap");
+
+:root.theme-dark {
+  --td-bg: #FFC5D3;
+  --td-panel: #FFD5DF;
+  --td-raised: #FFE4EA;
+  --td-surface: #F4B7C8;
+  --td-accent: #B77D9D;
+  --td-fill: #A96F90;
+  --td-fill-active: #925C7B;
+  --td-tint: rgba(169, 111, 144, 0.13);
+  --td-text: #553D4B;
+  --td-text-2: #795B6B;
+  --td-muted: #94798A;
+  --td-line: rgba(105, 68, 88, 0.13);
+  --td-line-strong: rgba(105, 68, 88, 0.22);
+  --td-hover: rgba(169, 111, 144, 0.08);
+
+  --background-primary: var(--td-bg);
+  --background-secondary: var(--td-panel);
+  --background-secondary-alt: var(--td-panel);
+  --background-secondary-lighter: var(--td-raised);
+  --background-tertiary: var(--td-surface);
+  --background-textarea: var(--td-raised);
+  --background-channel-header: var(--td-panel);
+  --form-surface-background: var(--td-raised);
+  --background-modifier-hover: var(--td-hover);
+  --background-modifier-selected: var(--td-surface);
+  --background-modifier-accent: var(--td-line);
+  --background-modifier-accent-focus: var(--td-accent);
+  --surface-interactive-hover-bg: var(--td-hover);
+  --surface-interactive-selected-bg: var(--td-surface);
+  --surface-interactive-selected-color: var(--td-text);
+  --border-color: var(--td-line);
+  --border-color-hover: var(--td-line-strong);
+  --border-color-focus: var(--td-accent);
+  --focus-primary: var(--td-accent);
+
+  --user-area-divider-color: var(--td-line);
+  --channel-header-divider-color: var(--td-line);
+  --settings-border-color: var(--td-line);
+  --settings-surface-background: var(--td-panel);
+  --settings-hover-background: var(--td-hover);
+  --skeleton-chrome-border-color: var(--td-line);
+
+  --text-primary: var(--td-text);
+  --text-chat: var(--td-text);
+  --text-secondary: var(--td-text-2);
+  --text-primary-muted: var(--td-text-2);
+  --text-chat-muted: var(--td-text-2);
+  --text-tertiary: var(--td-text-2);
+  --text-tertiary-secondary: var(--td-muted);
+  --text-tertiary-muted: var(--td-muted);
+  --text-link: #93627F;
+  --message-timestamp-color: var(--td-muted);
+  --interactive-muted: var(--td-muted);
+  --interactive-active: var(--td-text);
+
+  --brand-primary: var(--td-fill);
+  --brand-secondary: var(--td-accent);
+  --brand-primary-light: #D9A3B9;
+  --brand-primary-fill: #FFFFFF;
+  --text-on-brand-primary: #FFFFFF;
+  --accent-primary: var(--td-accent);
+
+  --button-primary-fill: var(--td-fill);
+  --button-primary-active-fill: var(--td-fill-active);
+  --button-primary-text: #FFFFFF;
+  --button-secondary-fill: #F4B7C8;
+  --button-secondary-active-fill: #EBAABD;
+  --button-secondary-text: var(--td-text);
+  --button-secondary-active-text: var(--td-text);
+  --button-ghost-text: var(--td-text);
+  --button-outline-border: var(--td-line-strong);
+  --button-outline-text: var(--td-text);
+  --control-button-normal-bg: transparent;
+  --control-button-normal-text: var(--td-text-2);
+  --control-button-hover-bg: var(--td-surface);
+  --control-button-hover-text: var(--td-text);
+  --control-button-active-bg: var(--td-tint);
+  --control-button-active-text: var(--td-fill);
+
+  --message-mention-color: #93627F;
+  --message-mention-bg: rgba(169, 111, 144, 0.13);
+  --message-mention-bg-hover: rgba(169, 111, 144, 0.21);
+  --message-reply-color: #89739F;
+  --message-reply-bg: rgba(137, 115, 159, 0.12);
+  --markup-mention-text: #93627F;
+  --markup-mention-border: transparent;
+  --message-preview-card-background: var(--td-panel);
+  --message-preview-card-border: var(--td-line);
+
+  --radius-sm: 3px;
+  --radius-md: 5px;
+  --radius-lg: 7px;
+  --radius-xl: 9px;
+  --radius-2xl: 11px;
+  --media-border-radius: 7px;
+
+  --font-sans: "IBM Plex Sans", "Fluxer Sans", system-ui, var(--font-fallback-sans), sans-serif;
+
+  --scrollbar-thumb-bg: #D99EBA;
+  --scrollbar-thumb-bg-hover: #C487A5;
+  --scrollbar-track-bg: transparent;
+}
+
+.theme-dark [aria-current="page"] [data-flx="app.channel-item.channel-item-core.channel-item-core"] {
+  background: rgba(169, 111, 144, 0.13);
+}
+
+.theme-dark [data-flx="app.channel-item.channel-item-core.channel-item-icon"],
+.theme-dark [aria-current="page"] [data-flx="app.channel-item.channel-item-core.channel-item-icon"] {
+  color: #6C557F;
+}
+
+.theme-dark [data-flx="app.channel-item-content.category-name"],
+.theme-dark [data-flx="channel.member-list-group-header"],
+.theme-dark [data-flx^="channel.user-message.message-username"] {
+  font-weight: 600;
+}
+
+.theme-dark [data-flx="channel.member-list-group-header"],
+.theme-dark [data-flx="app.channel-item-content.category-name"],
+.theme-dark [data-flx="app.settings-modal-layout.settings-modal-sidebar-category-title.sidebar-category-title"] {
+  color: #94798A;
+}
+
+.theme-dark [data-flx="app.sidebar-nav.fluxer-button.fluxer-button-icon"],
+.theme-dark [data-flx="app.sidebar-nav.favorites-button.fluxer-button-icon"],
+.theme-dark [data-flx="app.sidebar-nav.guild-list-item-presentation.guild-icon"]:has([data-flx="app.sidebar-nav.guild-list-item-presentation.guild-icon-acronym"]),
+.theme-dark [data-flx="channel.direct-message.dm-list.clickable-item.clickable-item.button"] {
+  --brand-primary: #D8C8F2;
+  --brand-primary-fill: #6C557F;
+  --text-on-brand-primary: #6C557F;
+  background-color: #D8C8F2;
+  color: #6C557F;
+  border-color: #C5B0E5;
+}
+
+.theme-dark [data-flx="app.sidebar-nav.fluxer-button.fluxer-button-icon"]:hover,
+.theme-dark [data-flx="app.sidebar-nav.favorites-button.fluxer-button-icon"]:hover,
+.theme-dark [data-flx="app.sidebar-nav.guild-list-item-presentation.guild-icon"]:has([data-flx="app.sidebar-nav.guild-list-item-presentation.guild-icon-acronym"]):hover,
+.theme-dark [data-flx="channel.direct-message.dm-list.clickable-item.clickable-item.button"]:hover {
+  --brand-primary: #C5B0E5;
+  --brand-primary-fill: #59436D;
+  background-color: #C5B0E5;
+  color: #59436D;
+}
+
+.theme-dark [data-flx="guild.guild-tabs.guild-roles-tab.role-item.overwrite-item.click.button"],
+.theme-dark [data-flx="channel.channel-tabs.channel-permissions-tab.overwrite-item.overwrite-item.click.button"],
+.theme-dark [data-flx="ui.form.combobox.item"],
+.theme-dark [data-flx="channel.embeds.attachments.textual-attachment-language-combobox.item"] {
+  --brand-primary: #F4B7C8;
+  --brand-primary-fill: #795B6B;
+}
+
+.theme-dark [data-flx="app.settings-modal-layout.settings-modal-sidebar-item.button"][data-selected="true"] {
+  background: rgba(169, 111, 144, 0.13);
+  color: #79536A;
+}
+
+.theme-dark [data-flx="app.modal.surface"],
+.theme-dark [data-flx="ui.action-menu.context-menu.popup"],
+.theme-dark [data-flx="ui.tooltip.tooltip.tooltip-container.tooltip"] {
+  border: 1px solid rgba(105, 68, 88, 0.18);
+}
+
+.theme-dark [data-flx="app.modal.modal-backdrop"] {
+  backdrop-filter: none;
+  -webkit-backdrop-filter: none;
+}
+
+.theme-dark [data-flx="app.modal.header.h3"] {
+  font-size: 1.125rem;
+  font-weight: 600;
+}
+
+.theme-dark [data-flx="app.modal.surface"],
+.theme-dark [data-flx="ui.action-menu.context-menu.popup"],
+.theme-dark [data-flx="ui.tooltip.tooltip.tooltip-container.tooltip"],
+.theme-dark [data-flx="channel.embeds.embed.rich-embed.embed"] {
+  box-shadow: none;
+}
+
+.theme-dark ::selection {
+  background: rgba(169, 111, 144, 0.25);
+  color: #553D4B;
+}
