@@ -1,6 +1,6 @@
 # NEXUS Themes for Fluxer
 
-This repository is where I share my custom CSS themes for [Fluxer](https://github.com/fluxerapp/fluxer). The themes change how Fluxer looks, such as its colours, fonts and corner shapes, while keeping its normal layout and features.
+This repository is where I share my custom CSS themes for [Fluxer](https://fluxer.com/). The themes change how Fluxer looks, such as its colours, fonts and corner shapes, while keeping its normal layout and features.
 
 ## How it works
 
