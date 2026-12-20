@@ -21,14 +21,16 @@ To update a theme, copy the latest version of its file and paste it over the old
 
 ## Broken themes
 
-Fluxer updates can change the parts of the app that these themes rely on. If something looks wrong or stops working, report it to me on Fluxer: **ItsNebu#6854**
+Fluxer updates can change the parts of the app that these themes rely on. If something looks wrong or stops working, you can report it to me on Fluxer: **ItsNebu#6854**
 
-Please include:
+Alternatively, if you've found a fix or would like to contribute, feel free to **open a pull request** on this repository with your proposed changes.
 
-- the name of the theme
-- what looks broken and where
-- whether you use the official Fluxer instance or a self-hosted one
-- a screenshot, with private messages and names hidden
+When reporting an issue, please include:
+
+- The name of the theme.
+- What looks broken and where.
+- Whether you use the official Fluxer instance or a self-hosted one.
+- A screenshot, with private messages and names hidden.
 
 ## Good to know
 
