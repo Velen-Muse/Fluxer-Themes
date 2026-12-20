@@ -1,0 +1,183 @@
+/* ==========================================================================
+   Tokyo Night  -  Fluxer Ultimate Theme Collection
+   Neon blue and purple over a dark navy skyline.
+   Mode: dark   |   Group: Dark & Modern
+   Install: paste into Fluxer > User Settings > Look & Feel (Quick CSS / Custom CSS),
+            or import this file under Themes. See INSTALLATION.md.
+   Scope: sets Fluxer's theme variables only, plus a few CSS-module selectors.
+   ========================================================================== */
+
+:root {
+  color-scheme: dark;
+
+  /* ---- Tokyo Night palette tokens (edit these to retune the whole theme) ---- */
+  --ft-d0: #16161e;
+  --ft-d1: #1a1b26;
+  --ft-d2: #1f2335;
+  --ft-d3: #24283b;
+  --ft-d4: #292e42;
+  --ft-o0: #565f89;
+  --ft-o1: #6b75a3;
+  --ft-o2: #8089b3;
+  --ft-s0: #9aa5ce;
+  --ft-s1: #a9b1d6;
+  --ft-s2: #c0caf5;
+  --ft-acc: #7aa2f7;
+  --ft-acc2: #bb9af7;
+  --ft-link: #7dcfff;
+  --ft-ok: #9ece6a;
+  --ft-warn: #e0af68;
+  --ft-err: #f7768e;
+  --ft-peach: #ff9e64;
+  --ft-mauve: #bb9af7;
+  --ft-sky: #2ac3de;
+  --ft-btn: #7aa2f7;
+  --ft-on-btn: #0b0b0f;
+  --ft-on-acc: #0b0b0f;
+  --ft-on-err: #0b0b0f;
+
+  /* ---- Surfaces ---- */
+  --background-primary: var(--ft-d0);
+  --background-secondary: var(--ft-d1);
+  --background-secondary-lighter: var(--ft-d2);
+  --background-secondary-alt: var(--ft-d3);
+  --background-tertiary: var(--ft-d2);
+  --background-channel-header: var(--ft-d1);
+  --guild-list-foreground: var(--ft-d2);
+  --background-header-secondary: var(--ft-d0);
+  --background-header-primary: var(--ft-d2);
+  --background-header-primary-hover: var(--ft-d3);
+  --background-textarea: var(--ft-d1);
+
+  /* ---- Text ---- */
+  --text-primary: var(--ft-s2);
+  --text-chat: var(--ft-s2);
+  --text-secondary: var(--ft-s1);
+  --text-tertiary: var(--ft-s0);
+  --text-primary-muted: var(--ft-o2);
+  --text-chat-muted: var(--ft-o2);
+  --text-tertiary-muted: var(--ft-o1);
+  --text-tertiary-secondary: var(--ft-o0);
+  --text-link: var(--ft-link);
+  --text-on-brand-primary: var(--ft-on-acc);
+  --text-code: var(--ft-s1);
+  --text-selection: #7aa2f759;
+  --text-warning: var(--ft-warn);
+  --text-feedback-positive: var(--ft-ok);
+
+  /* ---- Panel controls ---- */
+  --panel-control-bg: var(--ft-d0);
+  --panel-control-border: var(--ft-o1);
+  --panel-control-divider: var(--ft-o0);
+  --panel-control-highlight: var(--ft-o0);
+
+  /* ---- Hover / selected states ---- */
+  --background-modifier-hover: #24283bcc;
+  --background-modifier-selected: #1f2335;
+  --background-modifier-accent: var(--ft-d3);
+  --background-modifier-accent-focus: var(--ft-d4);
+  --control-button-normal-bg: transparent;
+  --control-button-hover-bg: var(--ft-d1);
+  --control-button-active-bg: var(--ft-d0);
+  --control-button-danger-text: var(--ft-err);
+  --control-button-danger-hover-bg: var(--ft-err);
+
+  /* ---- Brand ---- */
+  --brand-primary: var(--ft-acc);
+  --brand-secondary: var(--ft-acc2);
+  --brand-primary-light: #8aadf8;
+  --brand-primary-fill: var(--ft-d2);
+
+  /* ---- Status ---- */
+  --status-online: var(--ft-ok);
+  --status-idle: var(--ft-warn);
+  --status-dnd: var(--ft-err);
+  --status-offline: var(--ft-o1);
+  --status-danger: var(--ft-err);
+  --plutonium-icon: var(--ft-peach);
+  --accent-purple: var(--ft-mauve);
+
+  /* ---- Markup ---- */
+  --markup-mention-border: #8089b34c;
+  --markup-everyone-text: var(--ft-mauve);
+  --markup-everyone-fill: #bb9af72e;
+  --markup-everyone-border: #bb9af74c;
+  --markup-here-text: var(--ft-warn);
+  --markup-here-fill: #e0af682e;
+  --markup-here-border: #e0af684c;
+
+  /* ---- Buttons ---- */
+  --button-primary-fill: var(--ft-btn);
+  --button-primary-active-fill: #698bd4;
+  --button-primary-text: var(--ft-on-btn);
+  --button-secondary-fill: #c0caf51a;
+  --button-secondary-active-fill: #c0caf529;
+  --button-secondary-text: var(--ft-s2);
+  --button-danger-fill: var(--ft-err);
+  --button-danger-active-fill: #d4657a;
+  --button-danger-text: var(--ft-on-err);
+  --button-ghost-text: var(--ft-s2);
+  --button-inverted-fill: var(--ft-d2);
+  --button-inverted-text: var(--ft-s2);
+  --button-outline-border: 1px solid #c0caf54c;
+  --button-outline-text: var(--ft-s2);
+  --button-outline-active-fill: #c0caf529;
+  --button-outline-active-border: 1px solid #c0caf56b;
+
+  /* ---- Code, borders, alerts ---- */
+  --bg-code: var(--ft-d2);
+  --bg-code-block: var(--ft-d1);
+  --border-color: #24283b;
+  --border-color-hover: #292e42;
+  --border-color-focus: var(--ft-acc);
+  --focus-primary: var(--ft-sky);
+  --alert-note-color: var(--ft-sky);
+  --alert-tip-color: var(--ft-ok);
+  --alert-important-color: var(--ft-mauve);
+  --alert-warning-color: var(--ft-peach);
+  --alert-caution-color: var(--ft-err);
+
+  /* ---- Shadows (soft) ---- */
+  --shadow-sm: 0 1px 2px #0000004c;
+  --shadow-md: 0 2px 6px #00000059;
+  --shadow-lg: 0 6px 16px #00000066;
+  --shadow-xl: 0 12px 32px #00000073;
+
+  /* ---- Spoilers & scrollbars ---- */
+  --spoiler-overlay-color: #16161e38;
+  --spoiler-overlay-hover-color: #16161e52;
+  --scrollbar-thumb-bg: #6b75a38c;
+  --scrollbar-thumb-bg-hover: #8089b3d9;
+}
+
+/* ---- Code highlighting (highlight.js tokens used by Fluxer code blocks) ---- */
+.hljs { color: var(--ft-s1); background: var(--ft-d0); }
+.hljs-doctag, .hljs-keyword, .hljs-meta .hljs-keyword, .hljs-template-tag,
+.hljs-template-variable, .hljs-type, .hljs-variable.language_ { color: var(--ft-err); }
+.hljs-title, .hljs-title.class_, .hljs-title.class_.inherited__, .hljs-title.function_ { color: var(--ft-mauve); }
+.hljs-attr, .hljs-attribute, .hljs-literal, .hljs-meta, .hljs-number, .hljs-operator,
+.hljs-variable, .hljs-selector-attr, .hljs-selector-class, .hljs-selector-id { color: var(--ft-link); }
+.hljs-regexp, .hljs-string, .hljs-meta .hljs-string { color: var(--ft-sky); }
+.hljs-built_in, .hljs-symbol { color: var(--ft-peach); }
+.hljs-comment, .hljs-code, .hljs-formula { color: var(--ft-o2); }
+.hljs-name, .hljs-quote, .hljs-selector-tag, .hljs-selector-pseudo { color: var(--ft-ok); }
+.hljs-subst, .hljs-emphasis, .hljs-strong { color: var(--ft-s0); }
+.hljs-section { color: var(--ft-link); }
+.hljs-bullet { color: var(--ft-warn); }
+.hljs-addition { color: var(--ft-ok); background-color: #9ece6a26; }
+.hljs-deletion { color: var(--ft-err); background-color: #f7768e26; }
+
+/* ---- Component colour fixes (CSS-module class fragments; hash-proof [class*=] matching) ---- */
+[class*="VoiceCallView.module__root"] { background-color: var(--ft-d0); }
+[class*="MobileDownloadNagbar.module__platformIcon"],
+[class*="Divider.module__unreadBadge"],
+[class*="Messages.module__newMessagesBarText"],
+[class*="Messages.module__newMessagesBarAction"],
+[class*="ToggleButton.module__active"] { color: var(--ft-on-acc); }
+[class*="RadioGroup.module__group"] { --radio-dot-fill: var(--ft-on-acc); }
+[class*="Switch.module__switchThumb"] { background-color: var(--ft-on-acc); }
+[class*="NativeTitlebar.module__closeButton"]:hover { background-color: var(--ft-err); color: var(--ft-on-err); }
+[class*="ScrollIndicatorOverlay.module__indicator"],
+[class*="ScrollIndicatorOverlay.module__indicatorBrand"] { background-color: var(--ft-d3); color: var(--ft-s2); }
+[class*="module__clickableItemSelected"] [class*="clickableItemIcon"] { color: var(--ft-on-acc) !important; }
+[class^="PlutoniumContent.module__icon"] { color: var(--ft-peach); }
