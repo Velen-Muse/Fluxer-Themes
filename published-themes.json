@@ -1,5 +1,331 @@
 {
   "version": 1,
   "repository": "Velen-Muse/Fluxer-Themes",
-  "themes": {}
+  "themes": {
+    "AMOLED.css": {
+      "name": "AMOLED",
+      "versions": [
+        {
+          "theme_id": "52b504d20a8ae597",
+          "css_url": "https://fluxerusercontent.com/themes/52b504d20a8ae597.css",
+          "install_url": "https://fluxer.com/theme/52b504d20a8ae597",
+          "published_at": "2026-12-24T10:04:48+00:00",
+          "sha256": "b1b929acc51979f81c4a368bc8958e076a1378d446c864336825901a7fcfb8b9",
+          "method": "api"
+        }
+      ]
+    },
+    "Arctic.css": {
+      "name": "Arctic",
+      "versions": [
+        {
+          "theme_id": "2718f592a8870024",
+          "css_url": "https://fluxerusercontent.com/themes/2718f592a8870024.css",
+          "install_url": "https://fluxer.com/theme/2718f592a8870024",
+          "published_at": "2026-12-24T10:07:23+00:00",
+          "sha256": "cbb02ab20a0cb996459ac5175775c3ab4008023b60343ccd97fd8f476cf8dbfd",
+          "method": "api"
+        }
+      ]
+    },
+    "Catppuccin-Mocha.css": {
+      "name": "Catppuccin Mocha",
+      "versions": [
+        {
+          "theme_id": "305231fd84849226",
+          "css_url": "https://fluxerusercontent.com/themes/305231fd84849226.css",
+          "install_url": "https://fluxer.com/theme/305231fd84849226",
+          "published_at": "2026-12-24T10:07:27+00:00",
+          "sha256": "9fd4e02c96fa3e302b07159e6028e011255a6e1e24b4dd65a67e56833d12d96b",
+          "method": "api"
+        }
+      ]
+    },
+    "Cloud-Nine.css": {
+      "name": "Cloud Nine",
+      "versions": [
+        {
+          "theme_id": "b9269ec04628062a",
+          "css_url": "https://fluxerusercontent.com/themes/b9269ec04628062a.css",
+          "install_url": "https://fluxer.com/theme/b9269ec04628062a",
+          "published_at": "2026-12-24T10:07:31+00:00",
+          "sha256": "0c267e8d41fd3f02c8acef435dbbb51d7ff16185ff1561f936930a7bb8b7a0fd",
+          "method": "api"
+        }
+      ]
+    },
+    "Cyberpunk-2077.css": {
+      "name": "Cyberpunk 2077",
+      "versions": [
+        {
+          "theme_id": "7b468b171b80a091",
+          "css_url": "https://fluxerusercontent.com/themes/7b468b171b80a091.css",
+          "install_url": "https://fluxer.com/theme/7b468b171b80a091",
+          "published_at": "2026-12-24T10:07:35+00:00",
+          "sha256": "f1fdc499fb8deecb43f2ce553a02c4abb1616b18aa6b49204f06527cd0f2720d",
+          "method": "api"
+        }
+      ]
+    },
+    "Dracula.css": {
+      "name": "Dracula",
+      "versions": [
+        {
+          "theme_id": "ba1e3876f06e96c1",
+          "css_url": "https://fluxerusercontent.com/themes/ba1e3876f06e96c1.css",
+          "install_url": "https://fluxer.com/theme/ba1e3876f06e96c1",
+          "published_at": "2026-12-24T10:07:39+00:00",
+          "sha256": "c306d82d33d25f9439b71e8df5aa6bf4f354fe848f6543074586165130988d6d",
+          "method": "api"
+        }
+      ]
+    },
+    "GitHub-Dark.css": {
+      "name": "GitHub Dark",
+      "versions": [
+        {
+          "theme_id": "b87fcf37e563b5d3",
+          "css_url": "https://fluxerusercontent.com/themes/b87fcf37e563b5d3.css",
+          "install_url": "https://fluxer.com/theme/b87fcf37e563b5d3",
+          "published_at": "2026-12-24T10:07:42+00:00",
+          "sha256": "59e11ccdd430f063bef010c4ccae756226a95c5d3bbb555aca1d94c420f71824",
+          "method": "api"
+        }
+      ]
+    },
+    "Gruvbox.css": {
+      "name": "Gruvbox",
+      "versions": [
+        {
+          "theme_id": "f965cefbbafcef35",
+          "css_url": "https://fluxerusercontent.com/themes/f965cefbbafcef35.css",
+          "install_url": "https://fluxer.com/theme/f965cefbbafcef35",
+          "published_at": "2026-12-24T10:07:46+00:00",
+          "sha256": "2548ae059e22867ea2bf1a5fcd79d4ba21daf1c22bafbc801c6d4d9c372e483f",
+          "method": "api"
+        }
+      ]
+    },
+    "Holographic.css": {
+      "name": "Holographic",
+      "versions": [
+        {
+          "theme_id": "85998d72ef209a8c",
+          "css_url": "https://fluxerusercontent.com/themes/85998d72ef209a8c.css",
+          "install_url": "https://fluxer.com/theme/85998d72ef209a8c",
+          "published_at": "2026-12-24T10:07:50+00:00",
+          "sha256": "94e26b8b639e0b70c00cb9f5c963225e2012f021dfda776cd30d162536b6004a",
+          "method": "api"
+        }
+      ]
+    },
+    "Lavender-Dreams.css": {
+      "name": "Lavender Dreams",
+      "versions": [
+        {
+          "theme_id": "d8a1f3b0b58601c9",
+          "css_url": "https://fluxerusercontent.com/themes/d8a1f3b0b58601c9.css",
+          "install_url": "https://fluxer.com/theme/d8a1f3b0b58601c9",
+          "published_at": "2026-12-24T10:07:54+00:00",
+          "sha256": "a95f2343cb3dca265b25088e8e83f55d2d2b09b90b859e00b8366dc557743d8b",
+          "method": "api"
+        }
+      ]
+    },
+    "Matrix.css": {
+      "name": "Matrix",
+      "versions": [
+        {
+          "theme_id": "5d73dfbc3e4e17f6",
+          "css_url": "https://fluxerusercontent.com/themes/5d73dfbc3e4e17f6.css",
+          "install_url": "https://fluxer.com/theme/5d73dfbc3e4e17f6",
+          "published_at": "2026-12-24T10:07:58+00:00",
+          "sha256": "836ebc681c610a0da5517cb476652595b25664f6af7205955ffa9f2a0c81c7fc",
+          "method": "api"
+        }
+      ]
+    },
+    "Midnight.css": {
+      "name": "Midnight",
+      "versions": [
+        {
+          "theme_id": "3bb4c396cf6fa41f",
+          "css_url": "https://fluxerusercontent.com/themes/3bb4c396cf6fa41f.css",
+          "install_url": "https://fluxer.com/theme/3bb4c396cf6fa41f",
+          "published_at": "2026-12-24T10:08:01+00:00",
+          "sha256": "a47c716e8f6d39a28629d85162f70663a11554361928a2dbd1da5a379a970d56",
+          "method": "api"
+        }
+      ]
+    },
+    "Minimal-Grey.css": {
+      "name": "Minimal Grey",
+      "versions": [
+        {
+          "theme_id": "0787522beef58f0f",
+          "css_url": "https://fluxerusercontent.com/themes/0787522beef58f0f.css",
+          "install_url": "https://fluxer.com/theme/0787522beef58f0f",
+          "published_at": "2026-12-24T10:08:05+00:00",
+          "sha256": "23ad74b5fbdb4c8ddfefc0bedb832223ffdb892973d78869c791d633c4a09373",
+          "method": "api"
+        }
+      ]
+    },
+    "Neon-Nights.css": {
+      "name": "Neon Nights",
+      "versions": [
+        {
+          "theme_id": "1c0e6443f8ddacb8",
+          "css_url": "https://fluxerusercontent.com/themes/1c0e6443f8ddacb8.css",
+          "install_url": "https://fluxer.com/theme/1c0e6443f8ddacb8",
+          "published_at": "2026-12-24T10:08:09+00:00",
+          "sha256": "ffb0ee7fe20be97c91d5838d1d71eea78fa03c73989ee558a5e86f87ef350e22",
+          "method": "api"
+        }
+      ]
+    },
+    "NeusMinimal.css": {
+      "name": "Neus Minimal",
+      "versions": [
+        {
+          "theme_id": "854027d0d422a39f",
+          "css_url": "https://fluxerusercontent.com/themes/854027d0d422a39f.css",
+          "install_url": "https://fluxer.com/theme/854027d0d422a39f",
+          "published_at": "2026-12-24T10:08:13+00:00",
+          "sha256": "f5897b2d3954569bf7e6badb41807ecef99eb0243fe74effb03c5122b4faeeb0",
+          "method": "api"
+        }
+      ]
+    },
+    "Nexus Pastel Goth.css": {
+      "name": "Nexus Pastel Goth",
+      "versions": [
+        {
+          "theme_id": "f14274964ea0a0b7",
+          "css_url": "https://fluxerusercontent.com/themes/f14274964ea0a0b7.css",
+          "install_url": "https://fluxer.com/theme/f14274964ea0a0b7",
+          "published_at": "2026-12-24T10:08:17+00:00",
+          "sha256": "b2e97696b21c8cacb7fe41ab125f0d3203f93c00972346e6dc67d6ea5f72d0d6",
+          "method": "api"
+        }
+      ]
+    },
+    "NexusTide.css": {
+      "name": "Nexus Tide",
+      "versions": [
+        {
+          "theme_id": "5042ec721f48ae38",
+          "css_url": "https://fluxerusercontent.com/themes/5042ec721f48ae38.css",
+          "install_url": "https://fluxer.com/theme/5042ec721f48ae38",
+          "published_at": "2026-12-24T10:08:20+00:00",
+          "sha256": "1acc93c6e9053aff68e0d4cdfb7046735b2d507eeebd7485177821b55e47efc6",
+          "method": "api"
+        }
+      ]
+    },
+    "Nord.css": {
+      "name": "Nord",
+      "versions": [
+        {
+          "theme_id": "8b057088951675e8",
+          "css_url": "https://fluxerusercontent.com/themes/8b057088951675e8.css",
+          "install_url": "https://fluxer.com/theme/8b057088951675e8",
+          "published_at": "2026-12-24T10:08:24+00:00",
+          "sha256": "099594bf3978aa8709b7878397d9e376939152b80976a00129b23321c5819381",
+          "method": "api"
+        }
+      ]
+    },
+    "Pastel-Goth.css": {
+      "name": "Pastel Goth",
+      "versions": [
+        {
+          "theme_id": "cba173bb4b1843ff",
+          "css_url": "https://fluxerusercontent.com/themes/cba173bb4b1843ff.css",
+          "install_url": "https://fluxer.com/theme/cba173bb4b1843ff",
+          "published_at": "2026-12-24T10:08:28+00:00",
+          "sha256": "8f5580554ea7d7c952cc0f648b986635bdcdda2ca8a3d937275accfb384c89b3",
+          "method": "api"
+        }
+      ]
+    },
+    "RingRush.css": {
+      "name": "Sonic Velocity",
+      "versions": [
+        {
+          "theme_id": "e3c9d37501d7c9d3",
+          "css_url": "https://fluxerusercontent.com/themes/e3c9d37501d7c9d3.css",
+          "install_url": "https://fluxer.com/theme/e3c9d37501d7c9d3",
+          "published_at": "2026-12-24T10:08:32+00:00",
+          "sha256": "a54e86c25ee12a796fffafc185c568f5694b0fa30eb74731e2a2afd0bf7fcd25",
+          "method": "api"
+        }
+      ]
+    },
+    "Sakura.css": {
+      "name": "Sakura",
+      "versions": [
+        {
+          "theme_id": "25bcadfb5ab53baa",
+          "css_url": "https://fluxerusercontent.com/themes/25bcadfb5ab53baa.css",
+          "install_url": "https://fluxer.com/theme/25bcadfb5ab53baa",
+          "published_at": "2026-12-24T10:08:36+00:00",
+          "sha256": "4d588177873e920de960dc0ad04fd3cce847ccc05b56eff312096d7d142c34bd",
+          "method": "api"
+        }
+      ]
+    },
+    "Strawberry-Milk.css": {
+      "name": "Strawberry Milk",
+      "versions": [
+        {
+          "theme_id": "ddb26f245a7127a3",
+          "css_url": "https://fluxerusercontent.com/themes/ddb26f245a7127a3.css",
+          "install_url": "https://fluxer.com/theme/ddb26f245a7127a3",
+          "published_at": "2026-12-24T10:08:39+00:00",
+          "sha256": "01e8d26950379c4d18d5433d8eb9d1884ab3c68656765baefff79ed02101022d",
+          "method": "api"
+        }
+      ]
+    },
+    "Synthwave.css": {
+      "name": "Synthwave",
+      "versions": [
+        {
+          "theme_id": "b0ddb35a120f5c98",
+          "css_url": "https://fluxerusercontent.com/themes/b0ddb35a120f5c98.css",
+          "install_url": "https://fluxer.com/theme/b0ddb35a120f5c98",
+          "published_at": "2026-12-24T10:08:43+00:00",
+          "sha256": "91d727dff26d7f06f9036b1a6ec2faca9c49ed14b21aad6548b14ea1bcf521c8",
+          "method": "api"
+        }
+      ]
+    },
+    "Tokyo-Night.css": {
+      "name": "Tokyo Night",
+      "versions": [
+        {
+          "theme_id": "24d84a2e0e8e9d51",
+          "css_url": "https://fluxerusercontent.com/themes/24d84a2e0e8e9d51.css",
+          "install_url": "https://fluxer.com/theme/24d84a2e0e8e9d51",
+          "published_at": "2026-12-24T10:08:47+00:00",
+          "sha256": "71fc2674c677029cfdd5d86d4df8b094596ca6c52a5dfcc08ab6534d477af909",
+          "method": "api"
+        }
+      ]
+    },
+    "ToonFrost.css": {
+      "name": "Toon Frost",
+      "versions": [
+        {
+          "theme_id": "fe155d0e85e5ab30",
+          "css_url": "https://fluxerusercontent.com/themes/fe155d0e85e5ab30.css",
+          "install_url": "https://fluxer.com/theme/fe155d0e85e5ab30",
+          "published_at": "2026-12-24T10:08:51+00:00",
+          "sha256": "6629a6b975059ee3a0bda0dc1be11afca8b714b76c96435fa558d0f4301f8ad8",
+          "method": "api"
+        }
+      ]
+    }
+  }
 }
