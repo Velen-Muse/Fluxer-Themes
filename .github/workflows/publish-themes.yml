@@ -1,0 +1,54 @@
+# Validates themes and lists what needs publishing.
+# It deliberately holds no Fluxer token: publishing happens on your own computer.
+name: Theme check and publish preparation
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - "*.css"
+      - "themes.json"
+      - "published-themes.json"
+      - "scripts/**"
+      - ".github/workflows/publish-themes.yml"
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  prepare:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - name: Check out the repository
+        uses: actions/checkout@v5
+        with:
+          fetch-depth: 0
+          persist-credentials: false
+
+      - name: Fetch the previous publication records
+        env:
+          BEFORE: ${{ github.event.before || github.event.pull_request.base.sha }}
+        run: |
+          if [ -n "$BEFORE" ] && git cat-file -e "$BEFORE:published-themes.json" 2>/dev/null; then
+            git show "$BEFORE:published-themes.json" > "$RUNNER_TEMP/previous.json"
+          fi
+
+      - name: Validate themes and records
+        run: |
+          set -o pipefail
+          status=0
+          python3 scripts/validate.py --previous "$RUNNER_TEMP/previous.json" | tee "$RUNNER_TEMP/validate.txt" || status=$?
+          {
+            echo '## Validation'
+            echo '```text'
+            cat "$RUNNER_TEMP/validate.txt"
+            echo '```'
+          } >> "$GITHUB_STEP_SUMMARY"
+          exit $status
+
+      - name: List themes waiting to be published
+        if: ${{ !cancelled() }}
+        run: python3 scripts/publish.py plan | tee -a "$GITHUB_STEP_SUMMARY"
