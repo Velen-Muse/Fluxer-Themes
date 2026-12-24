@@ -1,94 +1,84 @@
-# Themes for Fluxer
+# NEXUS Themes for Fluxer
 
-A collection of custom CSS themes for [Fluxer](https://fluxer.com/), designed to give your interface a fresh new look.
+**Customise Fluxer, your way.** Custom CSS themes for [Fluxer](https://fluxer.com/).
 
-With 20 different themes to choose from, there's something for everyone.
+[Install](#install) · [Themes](#themes) · [Preview gallery](PREVIEWS.md) · [Contribute](#contribute)
 
-## Theme Previews
+## Install
 
-Want to see what the themes look like before installing them?
+**With an install link** (themes marked **Install** below)
 
-**[Browse the Theme Preview Gallery](PREVIEWS.md)**
+1. Click **Install** and log in to Fluxer if asked.
+2. Check the CSS in the **Import theme** window, then apply it.
 
-## Available Themes
+Applying a theme **replaces your Quick CSS**, so save any edits of your own first.
 
-| Theme | CSS File |
-|---|---|
-| AMOLED | `AMOLED.css` |
-| Arctic | `Arctic.css` |
-| Catppuccin Mocha | `Catppuccin-Mocha.css` |
-| Cloud Nine | `Cloud-Nine.css` |
-| Cyberpunk 2077 | `Cyberpunk-2077.css` |
-| Dracula | `Dracula.css` |
-| GitHub Dark | `GitHub-Dark.css` |
-| Gruvbox | `Gruvbox.css` |
-| Holographic | `Holographic.css` |
-| Lavender Dreams | `Lavender-Dreams.css` |
-| Matrix | `Matrix.css` |
-| Midnight | `Midnight.css` |
-| Minimal Grey | `Minimal-Grey.css` |
-| Neon Nights | `Neon-Nights.css` |
-| Nord | `Nord.css` |
-| Pastel Goth | `Pastel-Goth.css` |
-| Sakura | `Sakura.css` |
-| Strawberry Milk | `Strawberry-Milk.css` |
-| Synthwave | `Synthwave.css` |
-| Tokyo Night | `Tokyo-Night.css` |
+**Manually** (any theme)
 
-## Installation
+1. Open the theme's CSS file and copy everything.
+2. In Fluxer, set your appearance to **System**.
+3. Open **Quick CSS** in Fluxer's theme settings and paste, replacing any previous theme.
 
-Each theme is a single `.css` file. Fluxer has a built-in **Quick CSS** editor, so there's nothing to install or build.
+To remove a theme, clear Quick CSS.
 
-1. Choose a theme from this repository.
-2. Open its `.css` file and copy the entire contents.
-3. In Fluxer, set your appearance to **System**.
-4. Open **Quick CSS** in Fluxer's settings.
-5. Paste the CSS, replacing any previously installed theme.
+## Themes
 
-To return to Fluxer's default appearance, simply clear the Quick CSS editor.
+<!-- CATALOGUE:START -->
 
-## How it works
+| Theme | Description | Install | Files |
+|---|---|---|---|
+| AMOLED | True #000000 surfaces with a sharp electric-cyan accent. | Manual | [CSS](AMOLED.css) · [Preview](Previews/AMOLED.png) |
+| Arctic | Crisp whites, cool greys and icy blue accents. | Manual | [CSS](Arctic.css) · [Preview](Previews/Arctic.png) |
+| Catppuccin Mocha | Warm pastel colours on a soft dark background. | Manual | [CSS](Catppuccin-Mocha.css) · [Preview](Previews/Catppuccin-Mocha.png) |
+| Cloud Nine | Airy whites, light blues and soft periwinkle accents. | Manual | [CSS](Cloud-Nine.css) · [Preview](Previews/Cloud-Nine.png) |
+| Cyberpunk 2077 | Neon yellow on black with cyan and red hazard accents. | Manual | [CSS](Cyberpunk-2077.css) · [Preview](Previews/Cyberpunk-2077.png) |
+| Dracula | Purple, pink and dark charcoal from the Dracula palette. | Manual | [CSS](Dracula.css) · [Preview](Previews/Dracula.png) |
+| GitHub Dark | Inspired by GitHub's dark interface. | Manual | [CSS](GitHub-Dark.css) · [Preview](Previews/GitHub-Dark.png) |
+| Gruvbox | Warm retro browns, oranges and muted greens. | Manual | [CSS](Gruvbox.css) · [Preview](Previews/Gruvbox.png) |
+| Holographic | Iridescent cyan, pink and lilac over deep blue-violet. | Manual | [CSS](Holographic.css) · [Preview](Previews/Holographic.png) |
+| Lavender Dreams | Soft purple and pastel tones on pale lilac. | Manual | [CSS](Lavender-Dreams.css) · [Preview](Previews/Lavender-Dreams.png) |
+| Matrix | Black terminal with glowing phosphor green. | Manual | [CSS](Matrix.css) · [Preview](Previews/Matrix.png) |
+| Midnight | Deep black, quiet greys, one cool silver-blue accent. | Manual | [CSS](Midnight.css) · [Preview](Previews/Midnight.png) |
+| Minimal Grey | Clean monochrome styling with no colour noise. | Manual | [CSS](Minimal-Grey.css) · [Preview](Previews/Minimal-Grey.png) |
+| Neon Nights | Electric blue, violet and hot pink on deep indigo. | Manual | [CSS](Neon-Nights.css) · [Preview](Previews/Neon-Nights.png) |
+| Neus Minimal | A minimal dark theme with a soft violet accent. | Manual | [CSS](NeusMinimal.css) |
+| Nexus Pastel Goth | Pastel pink surfaces with a muted plum accent. | Manual | [CSS](Nexus%20Pastel%20Goth.css) |
+| Nexus Tide | True black with a calm teal accent. | Manual | [CSS](NexusTide.css) |
+| Nord | Nordic muted blues and greys from the Nord palette. | Manual | [CSS](Nord.css) · [Preview](Previews/Nord.png) |
+| Pastel Goth | Soft pink and muted lavender on plum-black. | Manual | [CSS](Pastel-Goth.css) · [Preview](Previews/Pastel-Goth.png) |
+| Sonic Velocity | Electric blues, golden rings and midnight darkness. Unofficial fan theme. | Manual | [CSS](RingRush.css) |
+| Sakura | Cherry-blossom pink on warm cream, with branch-brown details. | Manual | [CSS](Sakura.css) · [Preview](Previews/Sakura.png) |
+| Strawberry Milk | Pink and cream with gentle strawberry-red accents. | Manual | [CSS](Strawberry-Milk.css) · [Preview](Previews/Strawberry-Milk.png) |
+| Synthwave | Retro-80s purple with hot pink and sunset orange. | Manual | [CSS](Synthwave.css) · [Preview](Previews/Synthwave.png) |
+| Tokyo Night | Neon blue and purple over a dark navy skyline. | Manual | [CSS](Tokyo-Night.css) · [Preview](Previews/Tokyo-Night.png) |
+| Toon Frost | Bubbly messages and frosted glass panels. | Manual | [CSS](ToonFrost.css) |
 
-The themes use CSS variables to customise colours, fonts and other visual elements, alongside `data-flx` selectors to style specific parts of Fluxer's interface.
-
-Feel free to customise the CSS and make any theme your own!
+<!-- CATALOGUE:END -->
 
 ## Updates
 
-To update a theme, copy the latest version of its CSS file and paste it into Quick CSS, replacing the previous version.
+A published link never changes. When a theme is updated, it gets a **new** link here. Click it again to update.
 
-Remember to save a copy of any personal modifications before updating.
+## Publishing
 
-## Reporting Issues
+Themes are hosted by Fluxer through its theme API. GitHub Actions validates them; the maintainer publishes them from a local computer. See [SETUP.md](SETUP.md).
 
-Fluxer updates can sometimes change the parts of the interface these themes rely on.
+## Contribute
 
-If you encounter a broken theme or something doesn't look right, you can report it to me on Fluxer:
+Open a pull request with:
 
-**ItsNebu#6854**
+- one `.css` file in the repository root,
+- a matching `Previews/<same-name>.png`,
+- a title and description in a comment at the top of the CSS.
 
-Alternatively, you can open a pull request on this repository if you have a fix or improvement you'd like to contribute.
+Do not include publication records; the maintainer publishes accepted themes. Only CSS you have the right to share, please.
 
-When reporting an issue, please include:
+## Report a problem
 
-- The name of the affected theme.
-- What's broken and where it happens.
-- Whether you're using the official Fluxer instance or a self-hosted one.
-- A screenshot, with private messages and names hidden.
+Message **ItsNebu#6854** on Fluxer or open a pull request with a fix. Include the theme name, what broke, whether you use the official or a self-hosted instance, and a screenshot with private details hidden.
 
-## Contributions
+## Good to know
 
-Contributions are welcome!
-
-You can submit new themes, improvements or bug fixes by opening a pull request.
-
-Please include a matching preview image for any new themes, placed inside the `Previews/` folder.
-
-## Good to Know
-
-- Some themes load fonts from Google Fonts, so your device will contact Google when using them.
-- These themes are unofficial and are not affiliated with or endorsed by Fluxer.
-
----
-
-**NEXUS Themes** – Customise Fluxer, your way.
+- Some themes load Google Fonts, so your device contacts Google when using them.
+- Install links work on the official Fluxer instance. On a self-hosted instance, install manually.
+- These themes are unofficial and not affiliated with or endorsed by Fluxer.

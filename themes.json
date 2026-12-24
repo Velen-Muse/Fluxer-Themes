@@ -1,0 +1,14 @@
+{
+  "repository": "Velen-Muse/Fluxer-Themes",
+  "exclude": [],
+  "themes": {
+    "RingRush.css": {
+      "name": "Sonic Velocity",
+      "description": "Electric blues, golden rings and midnight darkness. Unofficial fan theme."
+    },
+    "NeusMinimal.css": { "name": "Neus Minimal", "description": "A minimal dark theme with a soft violet accent." },
+    "NexusTide.css": { "name": "Nexus Tide", "description": "True black with a calm teal accent." },
+    "Nexus Pastel Goth.css": { "name": "Nexus Pastel Goth", "description": "Pastel pink surfaces with a muted plum accent." },
+    "ToonFrost.css": { "name": "Toon Frost", "description": "Bubbly messages and frosted glass panels." }
+  }
+}
