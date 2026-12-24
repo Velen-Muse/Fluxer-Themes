@@ -1,0 +1,351 @@
+/* ==========================================================================
+   Sonic Velocity
+   Gotta go fast! A high-speed Sonic-inspired Fluxer theme featuring
+   electric blues, golden rings and midnight darkness.
+
+   Unofficial fan theme. Not affiliated with or endorsed by SEGA.
+   CSS only. Uses Fluxer theme variables and [data-flx] selectors.
+   ========================================================================== */
+
+/* 1. Palette ------------------------------------------------------------- */
+:root {
+  --sv-blue: #0066ff;
+  --sv-blue-bright: #1a75ff;
+  --sv-blue-deep: #0052cc;
+  --sv-midnight: #07152e;
+  --sv-night: #050b18;
+  --sv-raised: #0b1d3d;
+  --sv-gold: #ffd700;
+  --sv-cyan: #00cfff;
+  --sv-white: #f5f8ff;
+  --sv-muted: #91a8c7;
+  --sv-line: rgb(0 102 255 / 0.28);
+  --sv-glow: 0 0 0 1px rgb(0 207 255 / 0.3), 0 0 14px rgb(0 102 255 / 0.35);
+  --sv-ease: 160ms cubic-bezier(0.2, 0.8, 0.2, 1);
+}
+
+/* 2. Fluxer variables ---------------------------------------------------- */
+:root,
+.theme-dark,
+.theme-coal,
+.theme-light {
+  color-scheme: dark;
+
+  /* Surfaces */
+  --background-primary: var(--sv-night);
+  --background-secondary: #061026;
+  --background-secondary-lighter: var(--sv-midnight);
+  --background-secondary-alt: #040914;
+  --background-tertiary: #02060f;
+  --background-textarea: var(--sv-midnight);
+  --background-channel-header: var(--sv-night);
+  --background-modifier-hover: rgb(0 102 255 / 0.14);
+  --background-modifier-selected: rgb(0 102 255 / 0.32);
+  --background-modifier-accent: rgb(145 168 199 / 0.14);
+  --background-modifier-accent-focus: rgb(0 207 255 / 0.4);
+  --bg-primary: var(--sv-night);
+  --bg-secondary: var(--sv-midnight);
+  --bg-tertiary: #02060f;
+  --bg-hover: rgb(0 102 255 / 0.14);
+  --bg-active: rgb(0 102 255 / 0.32);
+  --form-surface-background: #040914;
+  --guild-header-popout-surface: var(--sv-midnight);
+
+  /* Text */
+  --text-primary: var(--sv-white);
+  --text-primary-muted: #c9d8f0;
+  --text-secondary: #b7c9e4;
+  --text-tertiary: var(--sv-muted);
+  --text-tertiary-muted: var(--sv-muted);
+  --text-tertiary-secondary: #7f97b8;
+  --text-chat: var(--sv-white);
+  --text-chat-muted: var(--sv-muted);
+  --text-link: var(--sv-cyan);
+  --text-warning: var(--sv-gold);
+  --text-on-brand-primary: #fff;
+  --background-header-primary: var(--sv-white);
+  --background-header-secondary: var(--sv-muted);
+  --interactive-active: var(--sv-white);
+  --interactive-muted: #7f97b8;
+  --surface-interactive-selected-color: var(--sv-white);
+  --guild-list-foreground: #142d5c;
+  --guilds-layout-item-bg: #142d5c;
+
+  /* Brand */
+  --brand-primary: var(--sv-blue);
+  --brand-primary-fill: #fff;
+  --brand-primary-light: var(--sv-cyan);
+  --brand-primary-pressed: var(--sv-blue-deep);
+  --brand-secondary: var(--sv-blue-deep);
+  --accent-primary: var(--sv-blue);
+  --accent-info: var(--sv-cyan);
+  --accent-warning: var(--sv-gold);
+
+  /* Buttons */
+  --button-primary-fill: var(--sv-blue);
+  --button-primary-active-fill: var(--sv-blue-deep);
+  --button-primary-text: #fff;
+  --button-secondary-fill: #1d3d78;
+  --button-secondary-active-fill: #274e96;
+  --button-secondary-text: var(--sv-white);
+  --button-secondary-active-text: #fff;
+  --button-ghost-text: var(--sv-white);
+  --button-outline-border: #4f78bd;
+  --button-outline-text: var(--sv-white);
+  --button-outline-active-fill: rgb(0 102 255 / 0.2);
+  --button-outline-active-border: var(--sv-cyan);
+
+  /* Borders and focus */
+  --border-color: var(--sv-line);
+  --border-color-hover: rgb(0 207 255 / 0.45);
+  --border-color-focus: var(--sv-cyan);
+  --theme-border: var(--sv-line);
+  --focus-primary: var(--sv-cyan);
+  --user-area-divider-color: var(--sv-line);
+
+  /* Mentions: gold, like picking up a ring */
+  --markup-mention-text: var(--sv-gold);
+  --markup-mention-fill: rgb(255 215 0 / 0.14);
+  --markup-mention-border: rgb(255 215 0 / 0.35);
+  --markup-everyone-text: var(--sv-gold);
+  --markup-everyone-fill: rgb(255 215 0 / 0.14);
+  --markup-everyone-border: rgb(255 215 0 / 0.35);
+  --markup-here-text: var(--sv-gold);
+  --markup-here-fill: rgb(255 215 0 / 0.14);
+  --markup-here-border: rgb(255 215 0 / 0.35);
+  --markup-jump-link-text: var(--sv-cyan);
+  --markup-jump-link-fill: rgb(0 207 255 / 0.12);
+
+  /* Code and quotes */
+  --bg-code: var(--sv-midnight);
+  --bg-code-block: #030813;
+  --bg-blockquote: rgb(0 102 255 / 0.08);
+  --code-block-border: var(--sv-line);
+
+  /* Scrollbars */
+  --scrollbar-thumb-bg: #173a78;
+  --scrollbar-thumb-bg-hover: var(--sv-blue);
+  --scrollbar-track-bg: transparent;
+
+  /* Shape */
+  --radius-sm: 0.25rem;
+  --radius-md: 0.5rem;
+  --radius-lg: 0.625rem;
+  --radius-xl: 0.75rem;
+}
+
+::selection {
+  background: var(--sv-blue);
+  color: #fff;
+}
+
+/* 3. Speed lines --------------------------------------------------------- */
+/* A blue streak with a short gold tail under the channel header. */
+[data-flx="channel.channel-header.header-wrapper"] {
+  background-image:
+    linear-gradient(90deg, var(--sv-blue), var(--sv-cyan) 60%, transparent),
+    linear-gradient(90deg, var(--sv-gold), transparent);
+  background-repeat: no-repeat;
+  background-size: 42% 2px, 14% 1px;
+  background-position: left bottom, left 2.5rem bottom 5px;
+}
+
+[data-flx="channel.channel-header.channel-name"] {
+  font-style: italic;
+  font-weight: 700;
+}
+
+/* Thin blue edge on the server rail and settings sidebar. */
+[data-flx="app.guilds-layout.guild-list.guild-list-scroller-wrapper"],
+[data-flx="app.settings-modal-layout.settings-modal-desktop-sidebar.desktop-sidebar"] {
+  box-shadow: inset -1px 0 0 var(--sv-line);
+}
+
+[data-flx="app.user-area.user-area-inner.user-area-container"] {
+  background-image:
+    linear-gradient(90deg, transparent, var(--sv-blue)),
+    linear-gradient(90deg, transparent, var(--sv-cyan)),
+    linear-gradient(90deg, transparent, var(--sv-blue));
+  background-repeat: no-repeat;
+  background-size: 45% 1px, 28% 1px, 18% 1px;
+  background-position: right top, right top 4px, right top 8px;
+}
+
+/* 4. Servers ------------------------------------------------------------- */
+[data-guild-list-focus-item] {
+  transition: filter var(--sv-ease);
+}
+
+[data-guild-list-focus-item]:hover {
+  filter: drop-shadow(0 0 6px rgb(0 207 255 / 0.65));
+}
+
+[data-guild-list-focus-item][aria-current]:not([aria-current="false"]) {
+  filter: drop-shadow(0 0 7px rgb(0 102 255 / 0.95));
+}
+
+[data-flx$="guild-indicator-bar"] {
+  background-color: var(--sv-gold);
+}
+
+/* 5. Channels and members ------------------------------------------------ */
+[data-flx="app.channel-item.channel-item-core.channel-item-core"],
+[data-flx="channel.member-list-item.button.context-menu"] {
+  transition:
+    background-color var(--sv-ease),
+    color var(--sv-ease),
+    box-shadow var(--sv-ease);
+}
+
+[data-flx="app.channel-item.channel-item-core.channel-item-core"]:hover,
+[data-flx="channel.member-list-item.button.context-menu"]:hover {
+  box-shadow: inset 3px 0 0 var(--sv-cyan);
+}
+
+[data-flx="channel.member-list-item.button.context-menu"]:active {
+  background-color: var(--background-modifier-selected);
+}
+
+/* 6. Messages ------------------------------------------------------------ */
+[data-flx-message-id][data-flx-mentioned] {
+  box-shadow: inset 3px 0 0 var(--sv-gold);
+}
+
+[data-flx="channel.message-action-bar.message-action-bar-core.action-bar"] {
+  border: 1px solid var(--sv-line);
+  box-shadow: 0 4px 16px rgb(0 0 0 / 0.55);
+}
+
+[data-flx="channel.message-reactions.message-reaction-item.reaction-button.click"] {
+  transition:
+    background-color var(--sv-ease),
+    border-color var(--sv-ease),
+    box-shadow var(--sv-ease);
+}
+
+[data-flx="channel.message-reactions.message-reaction-item.reaction-button.click"]:hover {
+  box-shadow: var(--sv-glow);
+}
+
+[data-flx="channel.message-reactions.message-reaction-item.reaction-button.click"][aria-pressed="true"] {
+  box-shadow: 0 0 0 1px var(--sv-gold);
+}
+
+/* 7. Composer and inputs ------------------------------------------------- */
+[data-flx="channel.lexical-channel-textarea-content.textarea-outer"],
+[data-flx="ui.form.input.input-content.input-wrapper"] {
+  transition: box-shadow var(--sv-ease);
+}
+
+[data-flx="channel.lexical-channel-textarea-content.textarea-outer"]:focus-within,
+[data-flx="ui.form.input.input-content.input-wrapper"]:focus-within {
+  box-shadow: var(--sv-glow);
+}
+
+[data-flx="channel.textarea.textarea-button.button-compact.click"]:hover {
+  color: var(--sv-gold);
+}
+
+/* 8. User area ----------------------------------------------------------- */
+[data-flx="app.user-area.user-area-inner.control-button.mute"],
+[data-flx="app.user-area.user-area-inner.control-button.deafen"] {
+  transition:
+    background-color var(--sv-ease),
+    color var(--sv-ease),
+    box-shadow var(--sv-ease);
+}
+
+[data-flx="app.user-area.user-area-inner.control-button.mute"]:hover,
+[data-flx="app.user-area.user-area-inner.control-button.deafen"]:hover {
+  box-shadow: var(--sv-glow);
+}
+
+/* 9. Settings ------------------------------------------------------------ */
+[data-flx="app.settings-modal-layout.settings-modal-sidebar-item.button"] {
+  transition:
+    background-color var(--sv-ease),
+    color var(--sv-ease),
+    box-shadow var(--sv-ease);
+}
+
+[data-flx="app.settings-modal-layout.settings-modal-sidebar-item.button"]:hover {
+  box-shadow: inset 3px 0 0 var(--sv-cyan);
+}
+
+[data-flx="app.settings-modal-layout.settings-modal-sidebar-item.button"][aria-selected="true"] {
+  background-color: var(--background-modifier-selected);
+  color: var(--sv-white);
+  box-shadow: inset 3px 0 0 var(--sv-gold);
+}
+
+/* A small gold ring beside each settings category. */
+[data-flx="app.settings-modal-layout.settings-modal-sidebar-category-title.sidebar-category-title"]::before {
+  content: "";
+  display: inline-block;
+  width: 0.5rem;
+  height: 0.5rem;
+  margin-inline-end: 0.4rem;
+  border: 2px solid var(--sv-gold);
+  border-radius: 50%;
+}
+
+/* Toggles: clear outline when off, blue with a cyan edge when on. */
+[data-flx="ui.form.switch.container"] [role="switch"] {
+  background-color: #34486e;
+  box-shadow: 0 0 0 1px var(--sv-muted);
+}
+
+[data-flx="ui.form.switch.container"] [role="switch"][data-state="checked"] {
+  background-color: var(--sv-blue-bright);
+  box-shadow: 0 0 0 1px var(--sv-cyan);
+}
+
+[data-flx="ui.form.switch.container"] [role="switch"]:focus-visible {
+  outline: 2px solid var(--sv-gold);
+  outline-offset: 2px;
+}
+
+/* 10. Menus, tooltips, popouts, modals and profiles ---------------------- */
+[data-flx="ui.action-menu.context-menu.popup"],
+[data-flx="ui.popover.searchable-list-popout.searchable-list-popout.popout"],
+[data-flx="user.profile.profile-card.profile-card-layout.profile-card"],
+[data-flx="app.modal.root"] {
+  border: 1px solid var(--sv-line);
+  box-shadow:
+    0 16px 40px rgb(0 0 0 / 0.7),
+    0 0 18px rgb(0 102 255 / 0.2);
+}
+
+[data-flx="ui.action-menu.context-menu.popup"] [role^="menuitem"][data-highlighted] {
+  box-shadow: inset 3px 0 0 var(--sv-cyan);
+}
+
+[data-flx="ui.tooltip.tooltip.tooltip-container.tooltip-content"] {
+  font-weight: 600;
+}
+
+[data-flx="app.modal.header.layout"] {
+  background-image: linear-gradient(90deg, var(--sv-blue), var(--sv-cyan), transparent 75%);
+  background-repeat: no-repeat;
+  background-size: 100% 2px;
+  background-position: left bottom;
+}
+
+[data-flx="user.profile.profile-card.profile-card-footer.footer-section"] {
+  border-top: 1px solid var(--sv-line);
+}
+
+/* 11. Keyboard focus and reduced motion ---------------------------------- */
+[data-guild-list-focus-item]:focus-visible,
+[data-flx="channel.member-list-item.button.context-menu"]:focus-visible,
+[data-flx="app.settings-modal-layout.settings-modal-sidebar-item.button"]:focus-visible {
+  outline: 2px solid var(--sv-cyan);
+  outline-offset: -2px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  [data-guild-list-focus-item],
+  [data-flx] {
+    transition-duration: 0.01ms;
+  }
+}
